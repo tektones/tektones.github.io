@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tektones — small tools for students learning across languages</title>
+<meta name="description" content="Free, open-source tools for students who study in a language that is not their own.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta property="og:title" content="tektones">
+<meta property="og:description" content="Free, open-source tools for students learning across languages.">
+<meta property="og:image" content="hero.png">
+<style>
+  :root { --ink: #1C2530; --wood: #E0A15A; --paper: #F7F1E8; --muted: #6B7480; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.6 -apple-system, "Segoe UI", "Helvetica Neue", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; color: var(--ink); background: var(--paper); }
+  header { background: var(--ink); color: #F3E2C7; }
+  .bar { max-width: 1040px; margin: 0 auto; padding: 18px 24px; display: flex; align-items: center; gap: 12px; }
+  .bar img { width: 36px; height: 36px; }
+  .bar b { font-size: 20px; letter-spacing: .02em; }
+  .bar nav { margin-left: auto; display: flex; gap: 14px; font-size: 14px; }
+  .bar nav a { color: #F3E2C7; opacity: .8; text-decoration: none; }
+  .bar nav a[aria-current] { opacity: 1; border-bottom: 2px solid var(--wood); }
+  .hero { display: block; width: 100%; max-width: 1600px; margin: 0 auto; aspect-ratio: 2 / 1; object-fit: cover; }
+  main { max-width: 1040px; margin: 0 auto; padding: 32px 24px 64px; }
+  h1 { font-size: clamp(28px, 4vw, 40px); line-height: 1.2; margin: 8px 0 12px; }
+  .lead { font-size: 19px; color: var(--muted); max-width: 720px; }
+  .greek { color: var(--muted); font-size: 15px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin-top: 32px; }
+  .card { background: #fff; border: 1px solid #E6DCCB; border-radius: 16px; padding: 22px; }
+  .card h2 { margin: 0 0 6px; font-size: 21px; }
+  .tag { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 99px; background: #F3E2C7; color: #7A4518; margin-bottom: 10px; }
+  .card p { margin: 0 0 12px; color: #3A4450; }
+  .card a.btn { display: inline-block; background: var(--ink); color: #fff; text-decoration: none; padding: 8px 14px; border-radius: 10px; font-size: 15px; }
+  .card a.btn.off { background: #B8BEC6; pointer-events: none; }
+  .principles { margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px 24px; }
+  .principles div b { display: block; }
+  .principles div { color: #3A4450; font-size: 15px; }
+  footer { text-align: center; color: var(--muted); font-size: 14px; padding: 24px; }
+  footer a { color: inherit; }
+  [data-lang]:not(.on) { display: none; }
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <img src="logo.svg" alt="">
+    <b>tektones</b>
+    <nav>
+      <a href="#" data-set="en">English</a>
+      <a href="#" data-set="ko">한국어</a>
+      <a href="#" data-set="zh">中文</a>
+    </nav>
+  </div>
+</header>
+<img class="hero" src="hero.png" alt="A wooden hand plane turns a sound wave into curls of letters from many alphabets.">
+<main>
+  <section data-lang="en">
+    <p class="greek">τέκτονες — Greek for “craftsmen, builders”</p>
+    <h1>Small, honest tools for students learning across languages.</h1>
+    <p class="lead">Free and open source. No accounts, no servers of ours, no tracking. Your audio and files go only where you send them.</p>
+  </section>
+  <section data-lang="ko">
+    <p class="greek">τέκτονες — 헬라어로 “장인들, 짓는 사람들”</p>
+    <h1>모국어가 아닌 언어로 공부하는 학생을 위한 작고 정직한 도구</h1>
+    <p class="lead">무료이고 오픈소스입니다. 가입도, 우리 서버도, 추적도 없습니다. 소리와 파일은 사용자가 보내는 곳으로만 갑니다.</p>
+  </section>
+  <section data-lang="zh">
+    <p class="greek">τέκτονες — 希腊语，意为“工匠、建造者”</p>
+    <h1>为用非母语学习的学生打造的小而诚实的工具</h1>
+    <p class="lead">免费、开源。无需注册，没有我们的服务器，不做追踪。你的音频和文件只会发送到你指定的地方。</p>
+  </section>
+
+  <div class="cards">
+    <article class="card">
+      <span class="tag" data-lang="en">In progress</span><span class="tag" data-lang="ko">만드는 중</span><span class="tag" data-lang="zh">开发中</span>
+      <h2>Live Translate</h2>
+      <p data-lang="en">Hold your phone or laptop toward the lecturer and read live subtitles in your language. Runs in the browser on Mac, Windows, Android and iPhone with your own free Gemini API key.</p>
+      <p data-lang="ko">휴대폰이나 노트북을 강사 쪽에 두면, 강의가 내 언어 자막으로 실시간으로 나옵니다. 맥·윈도우·안드로이드·아이폰 브라우저에서 내 무료 Gemini API 키로 돌아갑니다.</p>
+      <p data-lang="zh">把手机或电脑朝向讲课的人，即可实时看到母语字幕。在 Mac、Windows、Android 和 iPhone 的浏览器中运行，使用你自己的免费 Gemini API 密钥。</p>
+      <a class="btn off" href="#">Coming soon</a>
+    </article>
+    <article class="card">
+      <span class="tag" data-lang="en">Planned</span><span class="tag" data-lang="ko">준비 중</span><span class="tag" data-lang="zh">计划中</span>
+      <h2>Lecture Notes Kit</h2>
+      <p data-lang="en">Transcribe lecture recordings on your own computer, correct them with the audio, and turn them into study notes. Strong support for Hebrew lectures.</p>
+      <p data-lang="ko">강의 녹음을 내 컴퓨터에서 받아쓰고, 소리와 대조해 교정한 뒤 공부 노트로 만듭니다. 히브리어 강의를 특히 잘 다룹니다.</p>
+      <p data-lang="zh">在自己的电脑上转写课堂录音，对照音频校正，再整理成学习笔记。对希伯来语课程支持尤佳。</p>
+      <a class="btn off" href="#">Coming soon</a>
+    </article>
+  </div>
+
+  <div class="principles" data-lang="en">
+    <div><b>Free</b>No paywalls, no daily limits of ours.</div>
+    <div><b>Private</b>Nothing passes through our servers. We have none.</div>
+    <div><b>Open</b>MIT-licensed. Read it, fork it, improve it.</div>
+  </div>
+  <div class="principles" data-lang="ko">
+    <div><b>무료</b>유료 벽도, 우리가 정한 하루 한도도 없습니다.</div>
+    <div><b>사생활</b>우리 서버를 거치지 않습니다. 서버가 아예 없습니다.</div>
+    <div><b>공개</b>MIT 라이선스입니다. 읽고, 가져가고, 고쳐 주세요.</div>
+  </div>
+  <div class="principles" data-lang="zh">
+    <div><b>免费</b>没有付费墙，也没有我们设定的每日限额。</div>
+    <div><b>隐私</b>不经过我们的服务器——我们根本没有服务器。</div>
+    <div><b>开放</b>MIT 许可。欢迎阅读、复刻、改进。</div>
+  </div>
+</main>
+<footer><a href="https://github.com/tektones">github.com/tektones</a></footer>
+<script>
+  const pick = l => {
+    document.documentElement.lang = l;
+    document.querySelectorAll('[data-lang]').forEach(e => e.classList.toggle('on', e.dataset.lang === l));
+    document.querySelectorAll('[data-set]').forEach(a => a.toggleAttribute('aria-current', a.dataset.set === l));
+    try { localStorage.setItem('lang', l); } catch {}
+  };
+  document.querySelectorAll('[data-set]').forEach(a => a.onclick = e => { e.preventDefault(); pick(a.dataset.set); });
+  const nav = (navigator.language || 'en').slice(0, 2);
+  pick(localStorage.getItem('lang') || (['ko', 'zh'].includes(nav) ? nav : 'en'));
+</script>
+</body>
+</html>
