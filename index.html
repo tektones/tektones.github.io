@@ -79,7 +79,7 @@
       <p data-lang="en">Hold your phone or laptop toward the lecturer and read live subtitles in your language. Runs in the browser on Mac, Windows, Android and iPhone with your own free Gemini API key.</p>
       <p data-lang="ko">휴대폰이나 노트북을 강사 쪽에 두면, 강의가 내 언어 자막으로 실시간으로 나옵니다. 맥·윈도우·안드로이드·아이폰 브라우저에서 내 무료 Gemini API 키로 돌아갑니다.</p>
       <p data-lang="zh">把手机或电脑朝向讲课的人，即可实时看到母语字幕。在 Mac、Windows、Android 和 iPhone 的浏览器中运行，使用你自己的免费 Gemini API 密钥。</p>
-      <a class="btn" href="/live-translate/">Open</a> <a href="https://github.com/tektones/live-translate" style="margin-left:10px;color:#7A4518">GitHub</a>
+      <a class="btn" id="openLT" href="/live-translate/">Open</a> <a href="https://github.com/tektones/live-translate" style="margin-left:10px;color:#7A4518">GitHub</a>
     </article>
     <article class="card">
       <span class="tag" data-lang="en">Planned</span><span class="tag" data-lang="ko">준비 중</span><span class="tag" data-lang="zh">计划中</span>
@@ -114,6 +114,7 @@
     document.querySelectorAll('[data-lang]').forEach(e => e.classList.toggle('on', e.dataset.lang === l));
     document.querySelectorAll('[data-set]').forEach(a => a.toggleAttribute('aria-current', a.dataset.set === l));
     try { localStorage.setItem('lang', l); } catch {}
+    const lt = document.getElementById('openLT'); if (lt) { lt.href = '/live-translate/?lang=' + l; lt.textContent = { en: 'Open', ko: '열기', zh: '打开' }[l]; }
   };
   document.querySelectorAll('[data-set]').forEach(a => a.onclick = e => { e.preventDefault(); pick(a.dataset.set); });
   const nav = (navigator.language || 'en').slice(0, 2);
