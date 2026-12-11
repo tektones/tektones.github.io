@@ -21,7 +21,7 @@
   .bar nav { margin-left: auto; display: flex; gap: 14px; font-size: 14px; }
   .bar nav a { color: #F3E2C7; opacity: .8; text-decoration: none; }
   .bar nav a[aria-current] { opacity: 1; border-bottom: 2px solid var(--wood); }
-  .hero { display: block; width: 100%; max-width: 1600px; margin: 0 auto; aspect-ratio: 2 / 1; object-fit: cover; }
+  .hero { display: block; width: 100%; max-width: 1600px; margin: 0 auto; aspect-ratio: 16 / 7; object-fit: cover; }
   main { max-width: 1040px; margin: 0 auto; padding: 32px 24px 64px; }
   h1 { font-size: clamp(28px, 4vw, 40px); line-height: 1.2; margin: 8px 0 12px; }
   .lead { font-size: 19px; color: var(--muted); max-width: 720px; }
@@ -39,6 +39,7 @@
   footer { text-align: center; color: var(--muted); font-size: 14px; padding: 24px; }
   footer a { color: inherit; }
   [data-lang]:not(.on) { display: none; }
+  :lang(ko) body, body:lang(ko) { word-break: keep-all; overflow-wrap: anywhere; }
 </style>
 </head>
 <body>
