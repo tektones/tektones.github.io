@@ -89,6 +89,14 @@
       <p data-lang="zh">在自己的电脑上转写课堂录音并对照音频校正，再由 AI 智能体（Claude Code 或 Antigravity）整理成详细的学习笔记。支持 Windows 和 macOS，对希伯来语课程支持尤佳。</p>
       <a class="btn" href="https://github.com/tektones/lecture-notes">GitHub</a>
     </article>
+    <article class="card">
+      <span class="tag" data-lang="en">Available</span><span class="tag" data-lang="ko">공개</span><span class="tag" data-lang="zh">已发布</span>
+      <h2>PDF Tools</h2>
+      <p data-lang="en">Make scanned PDFs smaller and put every page on A4 or Letter, in the browser on any device. Your files are never uploaded.</p>
+      <p data-lang="ko">스캔한 PDF 를 줄이고 모든 쪽을 A4 나 Letter 크기로 맞춥니다. 어느 기기든 브라우저에서 쓰고, 파일을 어디에도 올리지 않습니다.</p>
+      <p data-lang="zh">压缩扫描版 PDF，并把每一页调整为 A4 或 Letter 大小。在任何设备的浏览器中使用，文件不会上传。</p>
+      <a class="btn" id="openPT" href="/pdf-tools/">Open</a> <a href="https://github.com/tektones/pdf-tools" style="margin-left:10px;color:#7A4518">GitHub</a>
+    </article>
   </div>
 
   <div class="principles" data-lang="en">
@@ -115,6 +123,7 @@
     document.querySelectorAll('[data-set]').forEach(a => a.toggleAttribute('aria-current', a.dataset.set === l));
     try { localStorage.setItem('lang', l); } catch {}
     const lt = document.getElementById('openLT'); if (lt) { lt.href = '/live-translate/?lang=' + l; lt.textContent = { en: 'Open', ko: '열기', zh: '打开' }[l]; }
+    const pt = document.getElementById('openPT'); if (pt) { pt.href = '/pdf-tools/?lang=' + l; pt.textContent = { en: 'Open', ko: '열기', zh: '打开' }[l]; }
   };
   document.querySelectorAll('[data-set]').forEach(a => a.onclick = e => { e.preventDefault(); pick(a.dataset.set); });
   const nav = (navigator.language || 'en').slice(0, 2);
